@@ -1,5 +1,9 @@
 Nome,Nivel,Elixir,Tipo,Raridade,Imagem,Dano,DanoPs,PontosDeVida,Alvos,Velocidade,VelocidadeImpacto,Alcance,Decks
-Ferreiro,1,5,TROPA,EPICA,file:/C:/Users/gamep/Downloads/Gemini_Generated_Image_gmtggogmtggogmtg%20(1).png,287,749,2278,TERRESTRE,MEDIA,2,CURTO,
-Rei,1,4,TROPA,EPICA,file:/C:/Users/gamep/Downloads/Untitled%20(2).png,100,100,1957,TERRESTRE,MEDIA,1,MEDIO,1-
-Obra Real,15,6,CONSTRUCAO,LENDARIA,file:/C:/Users/gamep/Downloads/Gemini_Generated_Image_n7ny2fn7ny2fn7ny%20(1).png,807,605,2882,AEREO_TERRESTRE,ALTA,2,MEDIO,1-
-Soneca,14,10,TROPA,LENDARIA,file:/C:/Users/gamep/AppData/Roaming/Microsoft/Windows/Network%20Shortcuts/kkkkkkkkkkkkkkkkkkkkkk.jpeg,304,516,2185,TERRESTRE,ALTA,2,LONGO,1-
+Capitão,15,4,TROPA,EPICA,file:/C:/Users/gamep/Downloads/capitaoGato.jpg,469,138,950,TERRESTRE,MEDIA,4,CURTO,1-
+Aviador,15,3,FEITICO,RARA,file:/C:/Users/gamep/Downloads/gatoAviador.jpg,247,877,2160,AEREO_TERRESTRE,MEDIA,3,CURTO,1-
+Slash,15,8,TROPA,LENDARIA,file:/C:/Users/gamep/Downloads/slash.jpg,1000,1000,3000,TERRESTRE,ALTA,5,LONGO,1-
+Potter,15,3,FEITICO,LENDARIA,file:/C:/Users/gamep/Downloads/ratoMago.jpg,930,922,1,TERRESTRE,ALTA,4,CURTO,1-
+Caseiro,6,8,CONSTRUCAO,COMUM,file:/C:/Users/gamep/Downloads/gatoCs.jpg,309,100,2032,TERRESTRE,BAIXA,3,CURTO,1-
+WW2,14,4,TROPA,EPICA,file:/C:/Users/gamep/Downloads/gatoBombardeio.jpg,799,100,564,AEREO_TERRESTRE,ALTA,2,CURTO,1-
+Neo,11,7,TROPA,LENDARIA,file:/C:/Users/gamep/Downloads/gatoMatrix.jpg,726,759,100,TERRESTRE,ALTA,1,CURTO,1-
+Rossi,9,5,TROPA,RARA,file:/C:/Users/gamep/Downloads/gatoDetetive.jpg,382,169,391,AEREO_TERRESTRE,MEDIA,1,CURTO,1-
